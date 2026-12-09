@@ -1,0 +1,17 @@
+TC01	Normal	Search an existing name	Found: Amit Kumar	Found: Amit Kumar	PASS
+TC02	Normal	Autocomplete prefix "aa" (inserted out of order)	Aarav Sharma, Aarti Rao	Aarav Sharma, Aarti Rao	PASS
+TC03	Normal	Count names with prefix "a"	3	3	PASS
+TC04	Normal	Delete a name that does not exist	false, size=1	false, size=1	PASS
+TC05	Edge	Autocomplete on an empty trie	(none)	(none)	PASS
+TC06	Edge	One item: add, autocomplete "z", delete	Zoya | size=0, nodes=0	Zoya | size=0, nodes=0	PASS
+TC07	Edge	Insert the same name twice	Duplicate, size=1	Duplicate, size=1	PASS
+TC08	Edge	Name is a prefix of others; delete the short one	Ann, Anna, Annabel | gone=1, longer kept=1 | Anna, Annabel	Ann, Anna, Annabel | gone=1, longer kept=1 | Anna, Annabel	PASS
+TC09	Edge	Case-insensitive search keeps original spelling	Found: MEERA Iyer	Found: MEERA Iyer	PASS
+TC10	Edge	Extra spaces are trimmed and collapsed	Kiran Rao	Kiran Rao	PASS
+TC11	Edge	Prefix with no matches ("xyz")	(none)	(none)	PASS
+TC12	Edge	Limit suggestions to 3 for prefix "d"	Dan, Dax, Dev	Dan, Dax, Dev	PASS
+TC13	Edge	Empty prefix lists all contacts A-Z	Asha, Meera, Zoya	Asha, Meera, Zoya	PASS
+TC14	Invalid	Add an empty / blank name	InvalidName, size=0	InvalidName, size=0	PASS
+TC15	Invalid	Add a name containing '@'	InvalidName, size=0	InvalidName, size=0	PASS
+TC16	Invalid	Add a contact with phone "12ab"	InvalidPhone, size=0	InvalidPhone, size=0	PASS
+TC17	Edge	Insert ~1000 random names then delete them all (nodes freed)	added>990, size=0, nodes=0	added>990, size=0, nodes=0	PASS

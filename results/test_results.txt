@@ -1,0 +1,19 @@
+TC01 [Normal ] Search an existing name  ->  PASS
+TC02 [Normal ] Autocomplete prefix "aa" (inserted out of order)  ->  PASS
+TC03 [Normal ] Count names with prefix "a"  ->  PASS
+TC04 [Normal ] Delete a name that does not exist  ->  PASS
+TC05 [Edge   ] Autocomplete on an empty trie  ->  PASS
+TC06 [Edge   ] One item: add, autocomplete "z", delete  ->  PASS
+TC07 [Edge   ] Insert the same name twice  ->  PASS
+TC08 [Edge   ] Name is a prefix of others; delete the short one  ->  PASS
+TC09 [Edge   ] Case-insensitive search keeps original spelling  ->  PASS
+TC10 [Edge   ] Extra spaces are trimmed and collapsed  ->  PASS
+TC11 [Edge   ] Prefix with no matches ("xyz")  ->  PASS
+TC12 [Edge   ] Limit suggestions to 3 for prefix "d"  ->  PASS
+TC13 [Edge   ] Empty prefix lists all contacts A-Z  ->  PASS
+TC14 [Invalid] Add an empty / blank name  ->  PASS
+TC15 [Invalid] Add a name containing '@'  ->  PASS
+TC16 [Invalid] Add a contact with phone "12ab"  ->  PASS
+TC17 [Edge   ] Insert ~1000 random names then delete them all (nodes freed)  ->  PASS
+
+17 / 17 test cases passed.

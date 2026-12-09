@@ -1,0 +1,11 @@
+Timing (median of 5 runs). Autocomplete = 3-letter prefix, top 5 suggestions.
+
+        n |   insert all |  insert/op |  search/op | autocomplete |   naive scan | speed-up |    insert |      trie
+          |         (ms) |       (us) |       (us) |    trie (us) |         (us) |      (x) |    growth |     nodes
+--------------------------------------------------------------------------------------------------------------------------
+     1000 |         0.80 |      0.798 |      0.402 |        0.350 |         1.98 |        6 |         - |      9399
+    10000 |        22.68 |      2.268 |      1.959 |        2.627 |        18.19 |        7 |     28.4x |     87860
+   100000 |       459.88 |      4.599 |      4.066 |       14.877 |       231.94 |       16 |     20.3x |    803090
+
+'insert growth' = insert-all time divided by the previous row (n grows 10x each row).
+A value near 10x means total insert time is linear in n, i.e. O(L) per insert.

@@ -1,0 +1,244 @@
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 3
+Enter prefix: a
+Max suggestions [10]: 7
+No contact starts with 'a'.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 1
+Enter name:   Riya   Sen 
+Enter 10-digit phone (press Enter to skip): 9876543210
+Added 'Riya Sen'.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 1
+Enter name: riya sen
+Enter 10-digit phone (press Enter to skip): 
+Not added: 'Riya Sen' already exists.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 1
+Enter name: R@vi
+Enter 10-digit phone (press Enter to skip): 
+Invalid input: Invalid character '@' (allowed: letters, digits, space, - . ').
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 1
+Enter name: Ravi
+Enter 10-digit phone (press Enter to skip): 12ab
+Invalid input: Phone must be exactly 10 digits.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 1
+Enter name: Riya Sharma
+Enter 10-digit phone (press Enter to skip): 
+Added 'Riya Sharma'.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 2
+Enter full name to search: RIYA SEN
+Found: Riya Sen  9876543210
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 3
+Enter prefix: riya
+Max suggestions [10]: 
+Showing 2 of 2 match(es):
+   1. Riya Sen                     9876543210
+   2. Riya Sharma                  (no phone)
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 5
+Enter full name to delete: Riya Sen
+Deleted 'Riya Sen'.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 5
+Enter full name to delete: Nobody
+'Nobody' was not found; nothing deleted.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 99
+Invalid choice. Please enter a number from 0 to 11.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: abc
+Invalid choice. Please enter a number from 0 to 11.
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 7
+1 contact(s), A-Z:
+   1. Riya Sharma                  (no phone)
+
+===== Contact Autocomplete (Trie) =====
+ 1. Add contact
+ 2. Search contact (exact name)
+ 3. Autocomplete by prefix
+ 4. Live typing demo
+ 5. Delete contact
+ 6. Count contacts with a prefix
+ 7. Display all contacts (A-Z)
+ 8. Load sample contacts
+ 9. Trie statistics
+10. Run timing benchmark
+11. Run built-in test cases
+ 0. Exit
+Enter your choice: 0
+Goodbye!
